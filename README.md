@@ -1,6 +1,6 @@
 # Atlas Geopolítico
 
-Directorio en español con 3.221 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
+Directorio en español con 5.221 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
 
 ## Vista local
 
@@ -40,3 +40,27 @@ Se incorporaron 300 fuentes repartidas entre las seis regiones y la cobertura gl
 2.000 fichas repartidas en 16 temas. El directorio incluye portales especializados, autoridades tributarias, asociaciones profesionales y publicaciones académicas. Cuando no se dispone de un enlace editorial, algunas fichas llevan al registro bibliográfico de la publicación.
 
 Las fuentes de referencia para la selección fueron [OpenAlex](https://openalex.org/), [DOAJ](https://doaj.org/), [IFAC](https://www.ifac.org/who-we-are/membership) y [OCDE](https://www.oecd.org/en/publications/tax-administration-2026_14d5750f-en/full-report/participating-tax-administrations_a8731007.html). La categoría deportiva reúne estadísticas, análisis futbolístico y archivos de cuotas. El catálogo muestra 60 fichas por página.
+
+## Ampliación de 2.000 fichas
+
+- Medios independientes · 161 incorporaciones.
+- Libertad de prensa · 100 incorporaciones.
+- Geopolítica · 145 incorporaciones.
+- Asociaciones de periodistas · 160 incorporaciones.
+- Excel · 90 incorporaciones.
+- Cursos en línea · 200 incorporaciones.
+- Aprender idiomas · 125 incorporaciones.
+- Herramientas de OSINT · 65 incorporaciones.
+- Privacidad · 75 incorporaciones.
+- Ciberseguridad · 90 incorporaciones.
+- Aplicaciones de código abierto · 186 incorporaciones.
+- Bots de trading · 55 incorporaciones.
+- Cine · 150 incorporaciones.
+- Repositorios de GitHub · 125 incorporaciones.
+- Matemáticas · 120 incorporaciones.
+- TV en vivo · 100 incorporaciones.
+- Bolsa de valores · 53 incorporaciones.
+
+Directorios consultados: [Project Oasis](https://directory.globalprojectoasis.org/), [IFJ](https://www.ifj.org/who/members), [IFEX](https://ifex.org/members/), [FIAF](https://www.fiafnet.org/pages/community/members.html), [DOAJ](https://doaj.org/), [Bellingcat](https://bellingcat.gitbook.io/toolkit), [Privacy Guides](https://www.privacyguides.org/en/tools/), [Awesome](https://github.com/sindresorhus/awesome), [OSSU](https://github.com/ossu), [EbookFoundation](https://github.com/EbookFoundation/free-programming-books), [Microsoft Support](https://support.microsoft.com/en-us/excel/excel-functions-alphabetical), [UN SSE](https://sseinitiative.org/exchanges-filter-search) y [WFE](https://www.world-exchanges.org/membership/membership-overview).
+
+Los recursos de idiomas incluyen una selección adaptada de [language-learning-resources de eyalev](https://github.com/eyalev/language-learning-resources), bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La categoría de TV usa páginas de canales y operadores, con el directorio de [iptv-org](https://github.com/iptv-org/database) como referencia; la emisión y el acceso geográfico dependen del proveedor.
