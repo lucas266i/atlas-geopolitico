@@ -1,6 +1,6 @@
 # Atlas Geopolítico
 
-Directorio en español con 5.221 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
+Directorio en español con 5.721 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
 
 ## Vista local
 
@@ -64,3 +64,7 @@ Las fuentes de referencia para la selección fueron [OpenAlex](https://openalex.
 Directorios consultados: [Project Oasis](https://directory.globalprojectoasis.org/), [IFJ](https://www.ifj.org/who/members), [IFEX](https://ifex.org/members/), [FIAF](https://www.fiafnet.org/pages/community/members.html), [DOAJ](https://doaj.org/), [Bellingcat](https://bellingcat.gitbook.io/toolkit), [Privacy Guides](https://www.privacyguides.org/en/tools/), [Awesome](https://github.com/sindresorhus/awesome), [OSSU](https://github.com/ossu), [EbookFoundation](https://github.com/EbookFoundation/free-programming-books), [Microsoft Support](https://support.microsoft.com/en-us/excel/excel-functions-alphabetical), [UN SSE](https://sseinitiative.org/exchanges-filter-search) y [WFE](https://www.world-exchanges.org/membership/membership-overview).
 
 Los recursos de idiomas incluyen una selección adaptada de [language-learning-resources de eyalev](https://github.com/eyalev/language-learning-resources), bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La categoría de TV usa páginas de canales y operadores, con el directorio de [iptv-org](https://github.com/iptv-org/database) como referencia; la emisión y el acceso geográfico dependen del proveedor.
+
+## Recursos en chino
+
+500 fichas en chino simplificado o tradicional, con 9 o 10 incorporaciones en cada una de las 54 categorías. Se conservan los nombres en chino y el filtro de idioma se muestra como **Chino**. El catálogo incluye sitios institucionales, recursos docentes, medios, documentación y referencias enciclopédicas; algunas herramientas o publicaciones ofrecen una edición localizada.
