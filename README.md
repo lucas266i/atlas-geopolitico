@@ -1,6 +1,6 @@
 # Atlas Geopolítico
 
-Directorio en español con 121 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, tema, idioma y tipo, y favoritos guardados en el navegador.
+Directorio en español con 621 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, tema, idioma y tipo, y favoritos guardados en el navegador.
 
 ## Vista local
 
@@ -18,3 +18,7 @@ Consulta la [documentación oficial de GitHub Pages](https://docs.github.com/pag
 ## Edición
 
 El catálogo está en el arreglo `sources` de `app.js`. Cada entrada contiene nombre, enlace, región, tema, idioma, tipo y descripción. Los favoritos se guardan en el navegador para cada sitio.
+
+## Datos de las 500 fuentes incorporadas
+
+Selección del [directorio abierto de Crosswire](https://crosswire.online/data), versión 2026-11-23, bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Atlas adaptó los nombres de regiones, categorías e idiomas, y redactó fichas breves en español. La categoría «Sin confirmar» indica que el idioma requiere comprobación.
