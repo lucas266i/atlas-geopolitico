@@ -1,6 +1,6 @@
 # Atlas Geopolítico
 
-Directorio en español con 1.221 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
+Directorio en español con 3.221 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
 
 ## Vista local
 
@@ -33,3 +33,10 @@ Referencias de selección: [División de Estadística de las Naciones Unidas](ht
 ## Finanzas y mercados
 
 Se incorporaron 300 fuentes repartidas entre las seis regiones y la cobertura global. El catálogo combina bolsas, infraestructura de mercado, reguladores, autoridades monetarias y organismos internacionales. Referencias de selección: [IOSCO](https://www.iosco.org/about/?subsection=membership), [SSE de Naciones Unidas](https://sseinitiative.org/exchanges-filter-search), [World Federation of Exchanges](https://www.world-exchanges.org/membership/membership-overview) y [BIS](https://www.bis.org/about/organisation/members).
+
+
+## Categorías incorporadas
+
+2.000 fichas repartidas en 16 temas. El directorio incluye portales especializados, autoridades tributarias, asociaciones profesionales y publicaciones académicas. Cuando no se dispone de un enlace editorial, algunas fichas llevan al registro bibliográfico de la publicación.
+
+Las fuentes de referencia para la selección fueron [OpenAlex](https://openalex.org/), [DOAJ](https://doaj.org/), [IFAC](https://www.ifac.org/who-we-are/membership) y [OCDE](https://www.oecd.org/en/publications/tax-administration-2026_14d5750f-en/full-report/participating-tax-administrations_a8731007.html). La categoría deportiva reúne estadísticas, análisis futbolístico y archivos de cuotas. El catálogo muestra 60 fichas por página.
