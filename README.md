@@ -1,6 +1,6 @@
 # Atlas Geopolítico
 
-Directorio en español con 921 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
+Directorio en español con 1.221 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
 
 ## Vista local
 
@@ -29,3 +29,7 @@ Selección del [directorio abierto de Crosswire](https://crosswire.online/data),
 
 Referencias de selección: [División de Estadística de las Naciones Unidas](https://unstats.un.org/home/nso_sites), [Data Worldwide](https://www.dataworldwide.org/websites/data_all-NSO.htm) y [TechnicalGIS](https://www.technicalgis.com/data-sources/theme/statistics/). Para Corea del Norte, Eritrea, la Santa Sede y Sudán se enlazan perfiles de UNdata. Para Colombia, México, Brasil y Argentina se incorporaron portales de datos de los organismos que ya figuraban en Economía.
 
+
+## Finanzas y mercados
+
+Se incorporaron 300 fuentes repartidas entre las seis regiones y la cobertura global. El catálogo combina bolsas, infraestructura de mercado, reguladores, autoridades monetarias y organismos internacionales. Referencias de selección: [IOSCO](https://www.iosco.org/about/?subsection=membership), [SSE de Naciones Unidas](https://sseinitiative.org/exchanges-filter-search), [World Federation of Exchanges](https://www.world-exchanges.org/membership/membership-overview) y [BIS](https://www.bis.org/about/organisation/members).
