@@ -1,6 +1,6 @@
 # Atlas Geopolítico
 
-Directorio en español con 6.721 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
+Directorio en español con 12.821 fichas de noticias, análisis y recursos de referencia. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
 
 ## Vista local
 
@@ -72,3 +72,15 @@ Los recursos de idiomas incluyen una selección adaptada de [language-learning-r
 ## Recursos en ruso y japonés
 
 Se añadieron 500 fichas en ruso y 500 en japonés. Cada uno de los 54 temas recibe 9 o 10 incorporaciones en cada idioma. Se incluyen sitios y documentación oficiales, revistas de [DOAJ](https://doaj.org/) y de [J-STAGE](https://www.jstage.jst.go.jp/journal/list/), y referencias enciclopédicas en su lengua original. Las revistas pueden publicar en más de un idioma.
+
+## Recursos en 16 idiomas
+
+Se añadieron 6.100 fichas. Los 16 idiomas están representados en cada una de las 54 categorías, con cantidades que varían según la disponibilidad de fuentes.
+
+| Fichas por idioma | Idiomas |
+| ---: | --- |
+| 500 | Francés, alemán, neerlandés, italiano, coreano, español, portugués, árabe, hindi y hebreo |
+| 200 | Turco, griego, noruego, danés y sueco |
+| 100 | Rumano |
+
+La ampliación incluye 4.424 artículos de Wikipedia identificados mediante los enlaces de sitio de [Wikidata](https://www.wikidata.org/wiki/Wikidata:Data_access), 1.250 revistas registradas en [DOAJ](https://doaj.org/docs/public-data-dump/) que admiten manuscritos en el idioma asignado y 426 portales y páginas de documentación. Se conservan los títulos en el idioma original. Una plataforma puede aportar varias fichas con enlaces distintos, y algunas revistas son multilingües.
