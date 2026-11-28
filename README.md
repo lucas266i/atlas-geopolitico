@@ -1,6 +1,6 @@
 # Atlas Geopolítico
 
-Directorio en español con 621 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, tema, idioma y tipo, y favoritos guardados en el navegador.
+Directorio en español con 721 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, tema, idioma y tipo, y favoritos guardados en el navegador.
 
 ## Vista local
 
