@@ -1,6 +1,6 @@
 # Atlas Geopolítico
 
-Directorio en español con 921 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, tema, idioma y tipo, y favoritos guardados en el navegador.
+Directorio en español con 921 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
 
 ## Vista local
 
@@ -17,7 +17,7 @@ Consulta la [documentación oficial de GitHub Pages](https://docs.github.com/pag
 
 ## Edición
 
-El catálogo está en el arreglo `sources` de `app.js`. Cada entrada contiene nombre, enlace, región, tema, idioma, tipo y descripción. Los favoritos se guardan en el navegador para cada sitio.
+El catálogo está en el arreglo `sources` de `app.js`. Cada entrada contiene nombre, enlace, región, tema, idioma, tipo y descripción. Los campos finales guardan idiomas adicionales, país o jurisdicción y temas secundarios. Una fuente puede aparecer en varios temas. Los favoritos se guardan en el navegador para cada sitio.
 
 ## Datos de las 500 fuentes incorporadas
 
@@ -28,3 +28,4 @@ Selección del [directorio abierto de Crosswire](https://crosswire.online/data),
 200 fichas cubren los 193 Estados miembros de la ONU, Palestina, la Santa Sede, Hong Kong, Macao, Puerto Rico, Taiwán y Kosovo. El filtro de idioma admite varias lenguas por ficha cuando se indican, y el buscador admite el nombre del país en español.
 
 Referencias de selección: [División de Estadística de las Naciones Unidas](https://unstats.un.org/home/nso_sites), [Data Worldwide](https://www.dataworldwide.org/websites/data_all-NSO.htm) y [TechnicalGIS](https://www.technicalgis.com/data-sources/theme/statistics/). Para Corea del Norte, Eritrea, la Santa Sede y Sudán se enlazan perfiles de UNdata. Para Colombia, México, Brasil y Argentina se incorporaron portales de datos de los organismos que ya figuraban en Economía.
+
