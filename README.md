@@ -1,6 +1,6 @@
 # Atlas Geopolítico
 
-Directorio en español con 721 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, tema, idioma y tipo, y favoritos guardados en el navegador.
+Directorio en español con 921 fuentes de noticias y análisis internacional. Incluye buscador, filtros por región, tema, idioma y tipo, y favoritos guardados en el navegador.
 
 ## Vista local
 
@@ -22,3 +22,9 @@ El catálogo está en el arreglo `sources` de `app.js`. Cada entrada contiene no
 ## Datos de las 500 fuentes incorporadas
 
 Selección del [directorio abierto de Crosswire](https://crosswire.online/data), versión 2026-11-23, bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Atlas adaptó los nombres de regiones, categorías e idiomas, y redactó fichas breves en español. La categoría «Sin confirmar» indica que el idioma requiere comprobación.
+
+## Estadísticas nacionales
+
+200 fichas cubren los 193 Estados miembros de la ONU, Palestina, la Santa Sede, Hong Kong, Macao, Puerto Rico, Taiwán y Kosovo. El filtro de idioma admite varias lenguas por ficha cuando se indican, y el buscador admite el nombre del país en español.
+
+Referencias de selección: [División de Estadística de las Naciones Unidas](https://unstats.un.org/home/nso_sites), [Data Worldwide](https://www.dataworldwide.org/websites/data_all-NSO.htm) y [TechnicalGIS](https://www.technicalgis.com/data-sources/theme/statistics/). Para Corea del Norte, Eritrea, la Santa Sede y Sudán se enlazan perfiles de UNdata. Para Colombia, México, Brasil y Argentina se incorporaron portales de datos de los organismos que ya figuraban en Economía.
