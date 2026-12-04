@@ -1,6 +1,6 @@
 # Atlas Geopolítico
 
-Directorio en español con 12.821 fichas de noticias, análisis y recursos de referencia. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
+Directorio en español con 14.821 fichas de noticias, análisis y recursos de referencia. Incluye buscador, filtros por región, país, tema, idioma y tipo, y favoritos guardados en el navegador.
 
 ## Vista local
 
@@ -84,3 +84,11 @@ Se añadieron 6.100 fichas. Los 16 idiomas están representados en cada una de l
 | 100 | Rumano |
 
 La ampliación incluye 4.424 artículos de Wikipedia identificados mediante los enlaces de sitio de [Wikidata](https://www.wikidata.org/wiki/Wikidata:Data_access), 1.250 revistas registradas en [DOAJ](https://doaj.org/docs/public-data-dump/) que admiten manuscritos en el idioma asignado y 426 portales y páginas de documentación. Se conservan los títulos en el idioma original. Una plataforma puede aportar varias fichas con enlaces distintos, y algunas revistas son multilingües.
+
+## Ampliación de Geopolítica
+
+Se añadieron 2.000 fichas sobre política exterior, diplomacia, instituciones y relaciones internacionales. Cubren los 209 países y territorios del catálogo, además de fuentes globales, y los 64 idiomas identificados en el directorio. Las etiquetas «Multilingüe» y «Sin confirmar» se usan para describir el estado del idioma.
+
+La ampliación incorpora 1.699 artículos enciclopédicos, 182 revistas académicas, 69 medios y 50 páginas institucionales. En las fichas enciclopédicas, el filtro «País» indica el territorio estudiado. Las revistas de DOAJ pueden publicar en varios idiomas.
+
+Referencias de selección: [Wikidata](https://www.wikidata.org/wiki/Help:Data_access), [DOAJ](https://doaj.org/docs/journal-csv) y [Crosswire](https://crosswire.online/data). La selección de Crosswire se adaptó bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
